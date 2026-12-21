@@ -5,4 +5,3 @@
 
 Rule ID | Category | Severity | Notes
 --------|----------|----------|-------
-TV0001 | Usage | Warning | MissingDescriptionAnalyzer
