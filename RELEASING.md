@@ -38,5 +38,8 @@ which reads them by name).
    ```
 
 5. Create a GitHub release for the tag with the notable changes.
-6. Bump the `TestingVial.NET` package references in Pipette.NET (`tests/Pipette.Core.Tests`, `tests/Fixtures`) and update its
-   `docs/testingvial-api.md`.
+6. Update Pipette.NET for the released API: bump the `TestingVial.NET` package references (`tests/Pipette.Core.Tests`,
+   `tests/Fixtures`), add both `EndToEndTestVial` metadata names and their `"E2E"` constructor mappings in
+   `src/Pipette.Core/Analysis/TestingVialSymbols.cs` and `src/Pipette.Core/Analysis/AttributeConstructorEvaluator.cs`,
+   add package-backed regression tests for both forms, and update `docs/testingvial-api.md`. Coordinate the Pipette release
+   so packaged E2E attributes are supported.
