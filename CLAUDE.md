@@ -13,7 +13,7 @@ dotnet build TestingVial.NET.slnx
 dotnet test TestingVial.NET.slnx
 ```
 
-- `TestingVial.NET/` — the library, multi-targeting net8.0, net9.0, net10.0, no dependencies.
+- `TestingVial.NET/` — the library, multi-targeting net8.0, net9.0, net10.0, net11.0, no dependencies.
 - `TestingVial.NET.Analyzers/` — Roslyn analyzers (netstandard2.0, Microsoft.CodeAnalysis 4.8 so they load in the .NET 8 SDK),
   packed into the library's package under `analyzers/dotnet/cs`. Rule `TV0001`: vial attribute without a `Description`. New
   rules go in `AnalyzerReleases.Unshipped.md` and get a README section (the diagnostic's help link points at it).

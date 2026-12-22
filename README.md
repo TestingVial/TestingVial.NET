@@ -208,7 +208,7 @@ To change the severity, use `.editorconfig`, e.g. `dotnet_diagnostic.TV0001.seve
 - **Inheritance support** - vials are inherited by derived classes
 - **Extensible** - create your own test type vials
 - **Description support** for documenting vial purposes
-- Compatible with **.NET 8**, **.NET 9** and **.NET 10**
+- Compatible with **.NET 8**, **.NET 9**, **.NET 10** and **.NET 11**
 - Uses **C# 13.0** features
 
 ## Benefits

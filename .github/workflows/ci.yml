@@ -15,10 +15,11 @@ jobs:
       - name: Set up .NET
         uses: actions/setup-dotnet@v4
         with:
-          # 10.0 builds every target framework; the 8.0 runtime runs the net8.0 tests.
+          # 11.0 builds every target framework; the 8.0 and 10.0 runtimes run the tests.
           dotnet-version: |
             8.0.x
             10.0.x
+            11.0.x
 
       - name: Build
         run: dotnet build TestingVial.NET.slnx -c Release
